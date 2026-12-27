@@ -1,5 +1,9 @@
 # dsh-read-inbox
 
+[![npm version](https://img.shields.io/npm/v/dsh-read-inbox?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-read-inbox)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
+[![dshfind downloads](https://dshfind.com/api/badge/PerryLink/dsh-read-inbox?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-read-inbox?ref=badge)
+
 简体中文 | [English](README-en.md)
 
 **面向 DeepSeek Harness 的微信读书 + flomo + RSS/OPML 统一本地阅读收件箱插件：零脆弱 CookieCloud、跨源 SHA-256 内容指纹自动去重、标签同义词折叠与每日 Top-5 待消化清单导出。**
@@ -33,6 +37,11 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-read-inbox'
 > 把我导出的微信读书 Markdown 和 flomo 笔记同步进阅读收件箱，把 `#Fiscal` 统一折叠为 `#财政`，然后给我挑出今天最值得优先消化的 5 条未读摘录。
 
 卸载请执行 `dsh plugin --profile <name> remove dsh-read-inbox`。
+
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
 
 ## 核心能力
 
@@ -75,7 +84,7 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-read-inbox'
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`
-- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`cordis ^4.0.0`
+- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
 
