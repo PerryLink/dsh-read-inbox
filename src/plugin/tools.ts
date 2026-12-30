@@ -57,6 +57,7 @@ export function createReadInboxTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       const { storePath, ...options } = args
       return boundedJson(searchReadNotes(storePath, { ...options, limit: options.limit ?? 25 }))
@@ -76,6 +77,7 @@ export function createReadInboxTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: (args) => !args.markReviewedIds || args.markReviewedIds.length === 0,
     async execute(args) {
       const { storePath, ...options } = args
       return boundedJson(listUnprocessedDigest(storePath, { ...options, topK: options.topK ?? 5 }))
@@ -116,6 +118,7 @@ export function createReadInboxTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: (args) => !args.outputPath,
     async execute(args) {
       const { storePath, ...options } = args
       return boundedJson(exportInboxMarkdown(storePath, { ...options, onlyUnprocessed: options.onlyUnprocessed ?? false }))
