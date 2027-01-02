@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Unified Local Reading Inbox",
+    "description": "Unified local reading inbox for WeRead, flomo, and RSS/OPML in DeepSeek Harness with zero cookie scraping, cross-source SHA-256 content deduplication, tag synonym folding, and daily Top-5 digest export.",
+    "detail": "docs/MARKET-en.md"
+  }
+}

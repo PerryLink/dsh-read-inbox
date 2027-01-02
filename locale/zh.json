@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "统一本地阅读收件箱",
+    "description": "面向 DeepSeek Harness 的微信读书、flomo 与 RSS/OPML 统一本地阅读收件箱插件：零脆弱 Cookie 抓取、跨源 SHA-256 指纹去重、标签同义词折叠与每日 Top-5 待消化清单导出。",
+    "detail": "docs/MARKET-zh.md"
+  }
+}
